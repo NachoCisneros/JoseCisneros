@@ -2,7 +2,7 @@
 <h3 align="center">Desarrollador Fullstack · Sistemas de gestión para comercios · React + TypeScript + Supabase</h3>
 
 <p align="center">
-  <a href="https://github.com/NachoCisneros"><img src="https://img.shields.io/badge/Portafolio-1E6B47?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"></a>
+  <a href="https://TU-PORTAFOLIO.netlify.app"><img src="https://img.shields.io/badge/Portafolio-1E6B47?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"></a>
   <a href="https://www.linkedin.com/in/jos%C3%A9-ignacio-cisneros-688627376/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:Nachocisneros15@gmail.com"><img src="https://img.shields.io/badge/Email-14231C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -20,7 +20,7 @@
 ### 🚀 Proyecto destacado
 
 **[INVEX](https://github.com/NachoCisneros/INVEX-GESTION-INVENTARIO-COMERCIOS)** — Sistema de gestión de inventario y ventas para comercios multi‑sucursal (proyecto en equipo). Incluye un módulo de **automatización con IA que carga facturas de compra a partir de una foto**.
-[Ver demo](https://DEMO-INVEX.pages.dev) · [Ver la automatización](https://github.com/NachoCisneros/INVEX-GESTION-INVENTARIO-COMERCIOS/tree/main/src/features/asistente)
+[Ver la automatización](https://github.com/NachoCisneros/INVEX-GESTION-INVENTARIO-COMERCIOS/tree/main/src/features/asistente)
 
 ### 🧰 Stack
 
